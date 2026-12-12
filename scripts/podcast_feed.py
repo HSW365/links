@@ -246,6 +246,14 @@ def main():
             mine = fetch_self()
         except Exception as e:
             print("Self-hosted list fetch failed, keeping last list:", e)
+        # an old episode he now hosts himself keeps its Spotify link for the page's "listen on Spotify" arrow
+        by_guid = {e.get("guid"): e for e in back}
+        for e in mine:
+            o = by_guid.get(e.get("guid"))
+            if o:
+                for k in ("spotify", "link"):
+                    if o.get(k):
+                        e[k] = o[k]
         seen = {e["guid"] for e in mine if e.get("guid")}
         eps = mine + [e for e in back if e.get("guid") not in seen]
         eps.sort(key=lambda e: e["date"], reverse=True)

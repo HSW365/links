@@ -1,19 +1,1266 @@
 {
  "show": "RESPECT DA GAME PODCAST hosted by Ali HOODSTAR365",
- "updated": "2026-12-12T20:00:00Z",
- "total": null,
+ "cover": "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded/2228305/2228305-1672670878341-0ee8b5faf01b4.jpg",
+ "updated": "2026-12-12T20:05:24Z",
+ "total": 156,
  "episodes": [
-  {"title": "EARTHQUAKE 4.8 & ECLIPSE 4.8 OH MY", "date": "2024-04-06T15:32:22Z", "duration": "00:32:24", "audio": "https://anchor.fm/s/de0b624/podcast/play/85056857/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-3-6%2F373427783-44100-2-8c6bb113f8606.m4a", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/EARTHQUAKE-4-8--ECLIPSE-4-8-OH-MY-e2i27sp", "spotify": "https://open.spotify.com/episode/5S828jI5hN7WgLzExYFRxD"},
-  {"title": "America has soldout", "date": "2024-04-05T20:46:10Z", "duration": "01:04:50", "audio": "https://anchor.fm/s/de0b624/podcast/play/85032769/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-3-5%2F30dc32ea-33d3-accb-db2c-bb232caf721e.mp3", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/America-has-soldout-e2i1gc1", "spotify": "https://open.spotify.com/episode/2nc8cTKbBcdaxVRwVtF9CW"},
-  {"title": "TIME TO UNITE", "date": "2024-03-18T16:25:59Z", "duration": "01:04:50", "audio": "https://anchor.fm/s/de0b624/podcast/play/84201290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-18%2F14c532ee-a01e-8d95-5a41-9c4ecbeadf90.mp3", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/TIME-TO-UNITE-e2h84ca", "spotify": "https://open.spotify.com/episode/6C2bAJSJjyzgGLdrCfp3s1"},
-  {"title": "Fortnite updates", "date": "2024-03-18T16:15:05Z", "duration": "00:21:11", "audio": "https://anchor.fm/s/de0b624/podcast/play/31500228/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-04-15%2F2d1bef4a4b8d60d34fc8a6559cfc4390.m4a", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Fortnite-updates-euvqg4", "spotify": "https://open.spotify.com/episode/0PSJ1NrzTflhr8m2wXb5HR"},
-  {"title": "Happy Mothers Day from Us to You!", "date": "2024-03-18T16:14:31Z", "duration": "00:22:17", "audio": "https://anchor.fm/s/de0b624/podcast/play/33159451/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-05-09%2F3715c506dd2b9b76594e5833ae498aa7.m4a", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Happy-Mothers-Day-from-Us-to-You-e10ieqr", "spotify": "https://open.spotify.com/episode/2Ox5qwDXua7UnGGdfrKJdq"},
-  {"title": "MLK HAD A DREAM", "date": "2024-01-15T19:49:14Z", "duration": "01:12:30", "audio": "https://anchor.fm/s/de0b624/podcast/play/81314562/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-15%2Fd7eb622a-b963-5321-4c7c-7224c1ee1897.mp3", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/MLK-HAD-A-DREAM-e2eg1a2", "spotify": "https://open.spotify.com/episode/1pcWwOCUBvYo8yAFdobROJ"},
-  {"title": "BIGGEST OPP", "date": "2023-12-13T16:48:33Z", "duration": "00:55:36", "audio": "https://anchor.fm/s/de0b624/podcast/play/79968844/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-13%2F359774136-44100-2-21c9897cfe678.m4a", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/BIGGEST-OPP-e2d6v4c", "spotify": "https://open.spotify.com/episode/2Ky8igVHJ3KntikzKQFDe7"},
-  {"title": "GOD TAKE THE WHEEL", "date": "2023-12-05T04:16:13Z", "duration": "00:33:48", "audio": "https://anchor.fm/s/de0b624/podcast/play/79572097/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-5%2Ff8a29798-26fb-fbbb-45f8-0b1ae6f0e3f9.mp3", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/GOD-TAKE-THE-WHEEL-e2cqrm1", "spotify": "https://open.spotify.com/episode/0T2M62XbkYZoI88zoqAEL6"},
-  {"title": "NO JOE STOP SENDING OUR BILLIONS TO UKRAINE EP.233", "date": "2023-08-14T15:15:51Z", "duration": "00:23:19", "audio": "https://anchor.fm/s/de0b624/podcast/play/74613825/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-14%2Fc9745789-3730-1370-8388-9b848d3883a8.mp3", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/NO-JOE-STOP-SENDING-OUR-BILLIONS-TO-UKRAINE-EP-233-e283hk1", "spotify": "https://open.spotify.com/episode/3MKJgEwatF9jbpBrOXmJFm"},
-  {"title": "HOODLUM SOLDIER", "date": "2023-06-28T19:25:43Z", "duration": "00:45:34", "audio": "https://anchor.fm/s/de0b624/podcast/play/72746006/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-29%2Fe7ca2b39-72f6-8572-a8b0-4ee09faad214.mp3", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HOODLUM-SOLDIER-e26ahim", "spotify": "https://open.spotify.com/episode/78nTa7mdbZROra2LLd2wBa"},
-  {"title": "HAPPY FATHERS DAY", "date": "2023-06-18T18:50:51Z", "duration": "00:25:20", "audio": "https://anchor.fm/s/de0b624/podcast/play/72297375/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-18%2Fe4f27006-37f5-18bc-3567-a24b3683dfd8.mp3", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HAPPY-FATHERS-DAY-e25srev"},
-  {"title": "GET YOUR MONEY RIGHT", "date": "2023-06-17T16:39:02Z", "duration": "00:25:20", "audio": "https://anchor.fm/s/de0b624/podcast/play/72261698/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-17%2Faa4d36bf-d478-303b-0eb0-94adee63d629.mp3", "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/GET-YOUR-MONEY-RIGHT-e25rok2"}
+  {
+   "title": "EARTHQUAKE 4.8 & ECLIPSE 4.8 OH MY",
+   "date": "2024-04-06T15:32:22Z",
+   "duration": "00:32:24",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/85056857/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-3-6%2F373427783-44100-2-8c6bb113f8606.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/EARTHQUAKE-4-8--ECLIPSE-4-8-OH-MY-e2i27sp",
+   "desc": "BIBLICAL TIMES WILL HUMANS REFLECT AND TAKE IT SERIOUS? F.CK NWO",
+   "spotify": "https://open.spotify.com/episode/5S828jI5hN7WgLzExYFRxD"
+  },
+  {
+   "title": "America has soldout",
+   "date": "2024-04-05T20:46:10Z",
+   "duration": "01:04:50",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/85032769/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-3-5%2F30dc32ea-33d3-accb-db2c-bb232caf721e.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/America-has-soldout-e2i1gc1",
+   "desc": "AIPAC has bought THE UNITED STATES CONGRESS AND SENATE.",
+   "spotify": "https://open.spotify.com/episode/2nc8cTKbBcdaxVRwVtF9CW"
+  },
+  {
+   "title": "TIME TO UNITE",
+   "date": "2024-03-18T16:25:59Z",
+   "duration": "01:04:50",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/84201290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-18%2F14c532ee-a01e-8d95-5a41-9c4ecbeadf90.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/TIME-TO-UNITE-e2h84ca",
+   "desc": "Its time for American citizens white black lations asians indians etc... To not fight and unite to get the goverment back to working for the people. Not the people working for the gov....",
+   "spotify": "https://open.spotify.com/episode/6C2bAJSJjyzgGLdrCfp3s1"
+  },
+  {
+   "title": "Fortnite updates",
+   "date": "2024-03-18T16:15:05Z",
+   "duration": "00:21:11",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/31500228/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-04-15%2F2d1bef4a4b8d60d34fc8a6559cfc4390.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Fortnite-updates-euvqg4",
+   "desc": "Fortnite recycler and more",
+   "spotify": "https://open.spotify.com/episode/0PSJ1NrzTflhr8m2wXb5HR"
+  },
+  {
+   "title": "Happy Mothers Day from Us to You!",
+   "date": "2024-03-18T16:14:31Z",
+   "duration": "00:22:17",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/33159451/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-05-09%2F3715c506dd2b9b76594e5833ae498aa7.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Happy-Mothers-Day-from-Us-to-You-e10ieqr",
+   "desc": "This podcast was about Mothers day with some fun thrown in for the ride",
+   "spotify": "https://open.spotify.com/episode/2Ox5qwDXua7UnGGdfrKJdq"
+  },
+  {
+   "title": "MLK HAD A DREAM",
+   "date": "2024-01-15T19:49:14Z",
+   "duration": "01:12:30",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/81314562/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-15%2Fd7eb622a-b963-5321-4c7c-7224c1ee1897.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/MLK-HAD-A-DREAM-e2eg1a2",
+   "desc": "MLK had a dream and in 2024 has the dream come true?",
+   "spotify": "https://open.spotify.com/episode/1pcWwOCUBvYo8yAFdobROJ"
+  },
+  {
+   "title": "BIGGEST OPP",
+   "date": "2023-12-13T16:48:33Z",
+   "duration": "00:55:36",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/79968844/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-13%2F359774136-44100-2-21c9897cfe678.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/BIGGEST-OPP-e2d6v4c",
+   "desc": "The world biggest opp is its citizens listen in as ALI TORRES gives his understanding and its meanings behind all the madness our the world. support our brand at hswstreetwear.com donationsto cashapp…",
+   "spotify": "https://open.spotify.com/episode/2Ky8igVHJ3KntikzKQFDe7"
+  },
+  {
+   "title": "GOD TAKE THE WHEEL",
+   "date": "2023-12-05T04:16:13Z",
+   "duration": "00:33:48",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/79572097/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-5%2Ff8a29798-26fb-fbbb-45f8-0b1ae6f0e3f9.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/GOD-TAKE-THE-WHEEL-e2cqrm1",
+   "desc": "THERE IS ALOT GOING ON AROUND THE WORLD IN A NEGATIVE. MAY WE ALL OUT FROM THAT.",
+   "spotify": "https://open.spotify.com/episode/0T2M62XbkYZoI88zoqAEL6"
+  },
+  {
+   "title": "NO JOE STOP SENDING OUR BILLIONS TO UKRAINE EP.233",
+   "date": "2023-08-14T15:15:51Z",
+   "duration": "00:23:19",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/74613825/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-14%2Fc9745789-3730-1370-8388-9b848d3883a8.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/NO-JOE-STOP-SENDING-OUR-BILLIONS-TO-UKRAINE-EP-233-e283hk1",
+   "desc": "This ep is crazy how is it that our president continues to send billions to Ukraine?",
+   "spotify": "https://open.spotify.com/episode/3MKJgEwatF9jbpBrOXmJFm"
+  },
+  {
+   "title": "HOODLUM SOLDIER",
+   "date": "2023-06-28T19:25:43Z",
+   "duration": "00:45:34",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/72746006/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-29%2Fe7ca2b39-72f6-8572-a8b0-4ee09faad214.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HOODLUM-SOLDIER-e26ahim",
+   "desc": "Here's my first published book on amazon.com its about a lost young man with no direction choosing to go serve his country for a better life. And it was an adventurous journey.",
+   "spotify": "https://open.spotify.com/episode/78nTa7mdbZROra2LLd2wBa"
+  },
+  {
+   "title": "HAPPY FATHERS DAY",
+   "date": "2023-06-18T18:50:51Z",
+   "duration": "00:25:20",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/72297375/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-18%2Fe4f27006-37f5-18bc-3567-a24b3683dfd8.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HAPPY-FATHERS-DAY-e25srev",
+   "desc": "TO ALL THE DADS AROUND THE WORLD THANK YOU FOR CREATING YOUR CHILDREN ALL 8.3 BILLION HERE ON EARTH."
+  },
+  {
+   "title": "GET YOUR MONEY RIGHT",
+   "date": "2023-06-17T16:39:02Z",
+   "duration": "00:25:20",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/72261698/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-17%2Faa4d36bf-d478-303b-0eb0-94adee63d629.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/GET-YOUR-MONEY-RIGHT-e25rok2",
+   "desc": "FED NOW JULY 2023 DIGITAL EVERTHANG"
+  },
+  {
+   "title": "WHAT'S MORE IMPORTANT",
+   "date": "2023-05-31T16:34:36Z",
+   "duration": "00:53:55",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/71356796/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-4-31%2Fc8675180-b2da-7095-0bde-3e7c89917c2e.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WHATS-MORE-IMPORTANT-e2504ts",
+   "desc": "Whats really important in America today?"
+  },
+  {
+   "title": "CAN I LIVE",
+   "date": "2023-04-25T17:22:13Z",
+   "duration": "01:02:08",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/69272481/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-3-25%2Fff215285-0477-7345-1b69-66bc50d29d09.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/CAN-I-LIVE-e230hf1",
+   "desc": "EP.222 TOPIC \"CAN I LIVE\" Concerning the state of affairs in America follow us on ig @respect_da_game_podcast_ subscribe to our youtube.com/respectdagamepodcast donations are welcomed send to via cashapp…"
+  },
+  {
+   "title": "STOP BLAMING THE YOUTH",
+   "date": "2023-04-18T16:38:13Z",
+   "duration": "00:43:24",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/68851624/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-3-18%2F324668524-44100-2-65a3ae483e964.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/STOP-BLAMING-THE-YOUTH-e22jmf8",
+   "desc": "TODAY'S YOUTH WERE PROGRAMMED TO BEHAVE THIS WAY IN 2023. Its ADULTS FAULT AND GREED......."
+  },
+  {
+   "title": "TRUMP FIASCO IS A MAJOR DISTRACTION",
+   "date": "2023-04-04T17:59:01Z",
+   "duration": "00:49:02",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/67951569/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-3-4%2F322161907-44100-2-d48bd22ddbc11.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/TRUMP-FIASCO-IS-A-MAJOR-DISTRACTION-e21o7gh",
+   "desc": "While the United States in distracted by the Trump indictment. The Us dollar is collapsing and we are the verge of WW3"
+  },
+  {
+   "title": "WHY HAS THE WORLD TURNED ON AMERICA",
+   "date": "2023-04-02T15:25:27Z",
+   "duration": "00:47:06",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/67789195/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-3-2%2F325ccd30-877c-5750-669d-4382a358f12d.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WHY-HAS-THE-WORLD-TURNED-ON-AMERICA-e21j8ub",
+   "desc": "THE WORLD HAS CAUGHT UP OR PASSED THE UNITED STATES IN DEVELOPMENT , WEALTH, MILITARY, TECHNOLOGY. mANY HAVE DECIDED TO PAIR UP WITH CHINA AND RUSSIA. LEAVING THE AMERICAN DOLLAR. NOW WHAT WILL THE UNITED STATES DO? GO…"
+  },
+  {
+   "title": "PARENTS PAY ATTENTION WHAT'S BEING TAUGHT TO YOUR KIDS IN SCHOOL!!!",
+   "date": "2023-03-23T07:12:00Z",
+   "duration": "01:12:58",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/67133204/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-2-23%2F319769594-44100-2-04eed0ba96b56.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/PARENTS-PAY-ATTENTION-WHATS-BEING-TAUGHT-TO-YOUR-KIDS-IN-SCHOOL-e20v8ak",
+   "desc": "Schools job is to teach our children how to become productive members of society. Not sexual preferences"
+  },
+  {
+   "title": "GUN LAWS 2023",
+   "date": "2023-02-02T18:35:03Z",
+   "duration": "01:21:06",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/64416941/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-1-2%2Ffbbb1438-713f-7544-4b16-db4de5c72cab.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/GUN-LAWS-2023-e1ucbnd",
+   "desc": "TIME TO UPDATE GUN LAWS REGARDING EX FELONS"
+  },
+  {
+   "title": "GAMBLING",
+   "date": "2023-01-30T12:33:04Z",
+   "duration": "00:59:56",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/64247081/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-30%2F310141914-44100-2-31170f1dc8605.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/GAMBLING-e1u75r9",
+   "desc": "LIFE IS A GAMBLE DONT TAKE IT FOR GRANT support our brand HOODSTARWORLD.COM SUBSCRIBE TO OUR YOUTUBE CHANNEL YOUTUBE.COM/HOODSTAR365TVRADIO donations are welcomed $hoodstar365tvradio01 via cashapp hoodstar365tvtadio.com"
+  },
+  {
+   "title": "DYSFUNCTIONAL SOCIETY",
+   "date": "2023-01-23T00:26:45Z",
+   "duration": "01:10:44",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/63883750/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-23%2Fe0916659-7117-2dc9-432d-9a247509706b.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/DYSFUNCTIONAL-SOCIETY-e1ts316",
+   "desc": "2023 THIS YEAR WILL BE ITS WILDEST NO RULES OR MOPRALS.....THE DEVIL IS A LIAR"
+  },
+  {
+   "title": "NFL PLAYERS AND MEDIA WORRIED BOUT THE WRONG SH.T",
+   "date": "2023-01-08T05:09:48Z",
+   "duration": "00:31:50",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/63198620/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-8%2F306462902-44100-2-7f289c3d24ad9.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/NFL-PLAYERS-AND-MEDIA-WORRIED-BOUT-THE-WRONG-SH-T-e1t75us",
+   "desc": "The NFL is run like a plantation and the players are in the slave trade. Its time for the league to do the right thing for its players while playing and in retirement."
+  },
+  {
+   "title": "THEY TRIED",
+   "date": "2023-01-02T17:21:30Z",
+   "duration": "00:30:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/8631943/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-03-11%2F990016931cd40dde6169bcc655113ed3.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/THEY-TRIED-e95u67",
+   "desc": "ENERAL TOPIC"
+  },
+  {
+   "title": "what you say",
+   "date": "2023-01-02T17:21:13Z",
+   "duration": "00:29:59",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/8821142/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2019-11-5%2F36715874-44100-2-dd75b8e238611.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/what-you-say-e9bmum",
+   "desc": "general topic"
+  },
+  {
+   "title": "NOPE",
+   "date": "2023-01-02T17:20:48Z",
+   "duration": "00:29:51",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/9015971/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-03-11%2Fa7bfa91ad8f3d60906a66a8b721bec95.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/NOPE-e9hl73",
+   "desc": "GENERAL TOPIC"
+  },
+  {
+   "title": "whats to come",
+   "date": "2023-01-02T17:20:28Z",
+   "duration": "00:36:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/9992313/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-0-27%2F45454329-44100-2-1bf4842ea15aa.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/whats-to-come-eafelp",
+   "desc": "general topic"
+  },
+  {
+   "title": "what you sayin",
+   "date": "2023-01-02T17:19:56Z",
+   "duration": "01:08:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10116015/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-2%2F46327752-44100-2-fe2ea965b955d.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/what-you-sayin-eaj7ff",
+   "desc": "general topic"
+  },
+  {
+   "title": "what love",
+   "date": "2023-01-02T17:19:29Z",
+   "duration": "00:43:35",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10217707/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-6%2F47066313-44100-2-7397ed5b8d748.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/what-love-eamapb",
+   "desc": "general topic"
+  },
+  {
+   "title": "lets talk bout it",
+   "date": "2023-01-02T17:19:14Z",
+   "duration": "01:32:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10445694/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-18%2F50481199-44100-2-317f2b4cab974.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/lets-talk-bout-it-eat9du",
+   "desc": "ggeneral topic"
+  },
+  {
+   "title": "gotta let it go",
+   "date": "2023-01-02T17:18:52Z",
+   "duration": "00:37:08",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10469359/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-19%2F50867351-44100-2-df396cd20f50a.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/gotta-let-it-go-eau0hf",
+   "desc": "general topic"
+  },
+  {
+   "title": "i never",
+   "date": "2023-01-02T17:18:35Z",
+   "duration": "00:59:22",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10521573/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-21%2F51569219-44100-2-52b46b4d915c6.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/i-never-eavjh5",
+   "desc": "general topic"
+  },
+  {
+   "title": "why you mad again",
+   "date": "2023-01-02T17:18:19Z",
+   "duration": "01:22:14",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10620097/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-25%2F52362118-44100-2-4295350a959cf.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/why-you-mad-again-eb2jo1",
+   "desc": "general topic"
+  },
+  {
+   "title": "yup",
+   "date": "2023-01-02T17:17:51Z",
+   "duration": "00:42:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10717669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-29%2F53509253-44100-2-fa986219a3738.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/yup-eb5j15",
+   "desc": "general topic"
+  },
+  {
+   "title": "Everytime NEVER FAILS",
+   "date": "2023-01-02T17:17:32Z",
+   "duration": "01:02:14",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10767904/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-2-2%2F53892016-44100-2-f5c0224063add.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Everytime-NEVER-FAILS-eb7430",
+   "desc": "general topic"
+  },
+  {
+   "title": "HIDDEN AGENDA NO MO",
+   "date": "2023-01-02T17:16:28Z",
+   "duration": "00:46:34",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/28746657/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-03-12%2F6b0a947252485762e64a4768b01ff92b.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HIDDEN-AGENDA-NO-MO-esbpf1",
+   "desc": "TRANSPARENTCY IS REAL....."
+  },
+  {
+   "title": "RESPECT DA GAME",
+   "date": "2023-01-02T17:15:47Z",
+   "duration": "00:29:57",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/30450990/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-2-31%2F171033112-44100-2-45c1ff5ebb37.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/RESPECT-DA-GAME-etvpre",
+   "desc": "The time for change has arrived!"
+  },
+  {
+   "title": "DMX LEGENDS NEVER DIE",
+   "date": "2023-01-02T17:15:15Z",
+   "duration": "00:45:44",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/30653088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-3-3%2F6fb03688-13bf-dcdf-800d-459905ef42bc.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/DMX-LEGENDS-NEVER-DIE-eu5v70",
+   "desc": "PRAYERS GO OUT TO DMX"
+  },
+  {
+   "title": "the Pandemic a year later",
+   "date": "2023-01-02T17:14:51Z",
+   "duration": "00:49:48",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/30785286/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-3-5%2F1727f4af-d5f2-fdfd-a203-69fe6048e8ef.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/the-Pandemic-a-year-later-eua0a6",
+   "desc": "How has the pandemic affect you and your family personally? support our merch www.Hoodstarworld/com and www.hoodstar365tvradio.com"
+  },
+  {
+   "title": "DMX RIP LEGENDS NEVER EVER DIE",
+   "date": "2023-01-02T17:14:20Z",
+   "duration": "00:38:08",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/31149811/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-3-10%2F591d11db-3b00-0214-c9ee-a00839149a00.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/DMX-RIP-LEGENDS-NEVER-EVER-DIE-eul49j",
+   "desc": "TOPIC DEATH OF THE GREAT DMX"
+  },
+  {
+   "title": "WHAT HAVE YOU DONE SINCE THE PANDEMIC?",
+   "date": "2023-01-02T17:14:00Z",
+   "duration": "00:25:24",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/32495606/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-04-29%2F5273fcfdee4ec822b0e136b8e0882c9e.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WHAT-HAVE-YOU-DONE-SINCE-THE-PANDEMIC-evu6hm",
+   "desc": "HAS YOUR LIFE IMPROVED OR BOTTOM OUT?"
+  },
+  {
+   "title": "Self investment",
+   "date": "2023-01-02T17:13:18Z",
+   "duration": "00:59:56",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/33261580/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-4-10%2F5d74f566-8e6c-41b3-d8ae-b96cb3c86bc5.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Self-investment-e10liic",
+   "desc": "Invest in yourselves the future is NOW!!"
+  },
+  {
+   "title": "PAY ATTENTION TO WHAT YOUR KIDS SCHOOL IS TEACHING THEM",
+   "date": "2023-01-02T17:12:44Z",
+   "duration": "00:40:36",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/33376192/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-4-12%2F127355a3-cc52-ef88-b348-8f8a1b8d1ea7.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/PAY-ATTENTION-TO-WHAT-YOUR-KIDS-SCHOOL-IS-TEACHING-THEM-e10p2g0",
+   "desc": "Parents have to pay attention to what their kids are learning everyday"
+  },
+  {
+   "title": "FREE FREE PALESTINE",
+   "date": "2023-01-02T17:12:08Z",
+   "duration": "01:40:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/33870750/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-05-21%2F179ae90ee617e102fe8df7cdcb44cd50.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/FREE-FREE-PALESTINE-e1185eu",
+   "desc": "IN DEPT COVO ON WHATS HAPPENING IN PALESTINE. AND SUGGEST HOW TO RESOLVE IT.... CEASE FIRE NOW...COME TO THE TABLE TO RESOLVE THE ISSUES....NO MORE HATE. LOVE IS THE KEY TO SUCCESS."
+  },
+  {
+   "title": "WE ALL WE GOT EP 141",
+   "date": "2023-01-02T17:11:15Z",
+   "duration": "00:40:59",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/39793890/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-8-4%2F749a1511-eb2a-6bad-a168-92bfb496377f.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WE-ALL-WE-GOT-EP-141-e16stp2",
+   "desc": "REALITY CHECK REAL LIFE NOT ENTERTAINMENT  RESPECT DA GAME PODCAST  MERCH www.HOODSTARWORLD.com www.HOODSTAR365TVRADIO.com go subscribe to our youtube/hoodstar365tvradio ig @hoodstar365 tiktok @hoodstar365tv"
+  },
+  {
+   "title": "STOP BLAMING THE WHITE MAN",
+   "date": "2023-01-02T17:10:17Z",
+   "duration": "01:02:46",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/45178649/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-11-21%2F964e8eed-df19-fdbc-0840-b0b5477e538f.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/STOP-BLAMING-THE-WHITE-MAN-e1c18ap",
+   "desc": "Its time for the Black and Latino community to stop blaming the white man for our demise. please go follow subscribe to all our social media platforms... @respect_da_game_podcast_ IG youtube.com/hoodstar365tvradio…"
+  },
+  {
+   "title": "WE BEEN HOODWINKED ONCE AGAIN. WAKE UP!",
+   "date": "2023-01-02T17:08:26Z",
+   "duration": "00:41:46",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/45461126/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-11-29%2Fac788a48-6e41-1814-6fe6-bbf25b86662b.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WE-BEEN-HOODWINKED-ONCE-AGAIN--WAKE-UP-e1c9s66",
+   "desc": "So through it all its been almost 3 years suffering from this plandemic.. Now it turns out the vaccine is flawed and the vaccinated are  the ones getting sick. Pray for my family.  Our platform is brought to you by:…"
+  },
+  {
+   "title": "OG'S STOP MISGUIDED THE YOUTH",
+   "date": "2023-01-02T17:07:43Z",
+   "duration": "01:14:08",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/45598778/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-0-2%2F0a9aa9a5-d6be-9241-3680-14cd93963b92.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/OGS-STOP-MISGUIDED-THE-YOUTH-e1ce2jq",
+   "desc": "TIME IS NOW FOR ACTION...TO CLAIM OUR COMMUNITIES BACK. OUR MERCH NOW AVAILBLE HOODSTARWORLD.COM LISTEN TO OUR RADIO STATION AT HOODSTAR365TVRADIO.COM"
+  },
+  {
+   "title": "WHAT'S THE SOLUTION TO STOP SELF HATE?",
+   "date": "2023-01-02T17:06:05Z",
+   "duration": "01:16:09",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/45885498/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-0-9%2F241450610-44100-2-f003892ecdd0c.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WHATS-THE-SOLUTION-TO-STOP-SELF-HATE-e1cmqjq",
+   "desc": "This episode is needed... with self hate at a alltime high with senseless gun violence in urban America.  How do we as an entire community combat this horrific behavior amongst the younger generation....tune in to…"
+  },
+  {
+   "title": "im inspired to inspire",
+   "date": "2023-01-02T17:04:49Z",
+   "duration": "00:52:54",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/46341740/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-0-18%2F7e7554d6-539e-8395-80ee-d1530fc80bb4.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/im-inspired-to-inspire-e1d4o5c",
+   "desc": "Lets uplift one another not hate and envy. There is trillions of dollars around the world. sponsored by www.HOODSTARWORLD.com youtube.com/hoodstarworld please go subscribe tiktok.com/hoodstarworld…"
+  },
+  {
+   "title": "YSL GANG SNITCHED",
+   "date": "2022-12-30T22:23:41Z",
+   "duration": "01:08:34",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/62885938/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2F2262b89e-cc48-5270-9df4-7ca0d04ef61a.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/YSL-GANG-SNITCHED-e1stkji",
+   "desc": "WHY SNITCH WHEN U BENEFITTED FROM BECOMING A CRIMINAL. DO YOUR TIME LIKE A MAN."
+  },
+  {
+   "title": "REALTALK 0N XMAS",
+   "date": "2022-12-26T05:21:35Z",
+   "duration": "00:49:24",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/62685923/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-26%2F304784775-44100-2-d02af0f4089bd.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/REALTALK-0N-XMAS-e1snh93",
+   "desc": "I HAD A DEEP CONVO FRIND MY NEW FRIEND FROM ATL IT GOT LIL DEEP BUT LISTEN IN AND ENJOY.  SUPPORT OUR BRAND HOODSTARWORLD.COM SUBSCRIBE TO OUR YOUTUBE CHANNEL HOODSTAR365TVRADIO FOLLOW US ON IG…"
+  },
+  {
+   "title": "HE DONT WANT YOU TO WIN!!!",
+   "date": "2022-11-28T17:21:20Z",
+   "duration": "00:56:38",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/61339092/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-28%2F3b701567-ffd0-0d20-34c1-d842007d0a1e.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HE-DONT-WANT-YOU-TO-WIN-e1ree0k",
+   "desc": "He being the devil he doesnt want you to ever win in your lifetime. But the devil a liar and he will never win NEVER!!! support our podcast by purchasing our merch at HOODSTARWORLD.com donations are welcomed send to…"
+  },
+  {
+   "title": "ITS TIME TO BLACKOUT",
+   "date": "2022-11-11T17:53:58Z",
+   "duration": "00:45:16",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/60476226/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-11%2F1e102ebe-106c-193f-f5d4-1aa8e2385399.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/ITS-TIME-TO-BLACKOUT-e1qk3c2",
+   "desc": "RESPECT DA GTAME PODCAST EP.205  TOPIC CONCERNING RACISM.  SPONSORED BY  HOODSTARWORLD.COM STREETWEAR FOLLOW US IG  @respect_da_game_podcast_   tiktok @respectdagamepodcast01  youtube.com/respectdagamepodcast"
+  },
+  {
+   "title": "LET THE TRUTH SET YOU FREE",
+   "date": "2022-11-04T22:21:36Z",
+   "duration": "00:35:44",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/60108487/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-4%2F987a3c6a-72e7-724e-bfe8-ea3d9c5a736f.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/LET-THE-TRUTH-SET-YOU-FREE-e1q8s87",
+   "desc": "LET THE TRUTH SET YOU FREE"
+  },
+  {
+   "title": "STOP SENSELESS GUN VIOLENCE ( RIP TAKEOFF-MIGOS)",
+   "date": "2022-11-01T16:54:32Z",
+   "duration": "00:48:06",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/59913837/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-1%2F42590811-1f26-6243-f409-ee2bd6b56fb0.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/STOP-SENSELESS-GUN-VIOLENCE--RIP-TAKEOFF-MIGOS-e1q2u5d",
+   "desc": "SAD DAY IN HIPHOP CULTURE TODAT TAKEOFF FROM MIGO WAS SHOT AND KILLED IN HOUSTON TEXAS.......SENSELESS GUN VIOLENCE MUST COME TO A STOP. HOODSTARWORLD.COM THE BRAND MOTTO IS NEGATIVE TO POSITIVE LETS DO BETTER. SUPPORT…"
+  },
+  {
+   "title": "SET HISTORY FREE",
+   "date": "2022-10-31T15:05:48Z",
+   "duration": "00:45:52",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/59854394/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-31%2Fe610324b-3ad5-3ce3-6e42-35ba35c678ab.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/SET-HISTORY-FREE-e1q143q",
+   "desc": "Every man or woan has the right to seek and learn their history. Its 2022 HISTORY cant be denied anymore...knowledge is power"
+  },
+  {
+   "title": "THE TRUTH HURTS",
+   "date": "2022-10-29T14:18:24Z",
+   "duration": "01:02:30",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/59765701/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-29%2F4ebb7971-2fea-f88b-be9e-358c14c6d1a4.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/THE-TRUTH-HURTS-e1pudg5",
+   "desc": "YE IS SACRIFICING HIS LIFE FOR DA CULTURE STOP TURNING YOUR BACKS ON HIM FOR  AMERICA'S APPROVAL."
+  },
+  {
+   "title": "YE EXPOSING THEM ALL",
+   "date": "2022-10-25T18:26:39Z",
+   "duration": "00:38:50",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/59565303/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-25%2F4668e4f8-5b55-c291-11a7-011b8ba91cc3.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/YE-EXPOSING-THEM-ALL-e1po9pn",
+   "desc": "TOPIC YE EXPOSING THE POWERS TO BE. TUNE IN TO ALL OUR EPISODES. SPONSORED BY HOODSTARWORLD.COM SHOP TODAY STREETWEAR"
+  },
+  {
+   "title": "YE A TRAIL BLAZER FOR DA CULTURE !!!",
+   "date": "2022-10-17T20:46:41Z",
+   "duration": "00:38:50",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/59209168/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-17%2F45f8281f-94d1-d53f-1325-a29d00b2d910.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/YE-A-TRAIL-BLAZER-FOR-DA-CULTURE-e1pde0g",
+   "desc": "YE IS EXPOSING THE TRUTH BOUT WHO CONTROLS THE MEDIA AND WHAT THEY AGENDAS ARE AND HOW IT HAS AFFECTED URBAN AMERICA IN A NEGATIVE LIGHT. iNCARCERATION DEATH IS THE END GOAL FOR URBAN AMERICA. ITS FOR ALL BLACK AND…"
+  },
+  {
+   "title": "ON THE VERGE OF WW3",
+   "date": "2022-10-14T14:07:44Z",
+   "duration": "00:47:06",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/59053562/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-14%2F0edf20b1-0263-ee9b-6406-b4341248ebe6.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/ON-THE-VERGE-OF-WW3-e1p8m1q",
+   "desc": "PAY ATTENTION WHATS HAPPENING WITH THE POWER COUNTRIES. SPONSORED BY HOODSTARWORLD.COM  DONATIONS ARE WELCOMED SEND TO CASHAPP $HOODSTAR365TVRADIO@GMAIL.COM PLEASE SUBSCRIBE"
+  },
+  {
+   "title": "KANYE WEST WHITE LIVES MATTER",
+   "date": "2022-10-04T17:48:47Z",
+   "duration": "00:40:33",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/58564909/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-4%2Fe0d0b29e-0b54-97c4-d638-4eb98a44842b.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/KANYE-WEST-WHITE-LIVES-MATTER-e1opord",
+   "desc": "Discussing the actual meaning concerning kanye west wearing white lives matter tee and its negative impact on Da Culture in 2022"
+  },
+  {
+   "title": "HOW SOCIAL MEDIA DESTROYED DA CULTURE.",
+   "date": "2022-10-03T19:40:02Z",
+   "duration": "00:46:44",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/58518874/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-3%2F289074483-44100-2-bf3211ce22752.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HOW-SOCIAL-MEDIA-DESTROYED-DA-CULTURE-e1oobsq",
+   "desc": "WHAT WILL YOU DO IF SOCIAL MEDIA WAS BANNED? BACK TO REALTY!!! SUPPORT OUR PLATFORM BY shopping our brand at Hoodstarworld.com and donating to $hoodstar365tvradio01 Please go subscribe to our youtube/hoodstarworld…"
+  },
+  {
+   "title": "THE NEW KKK IN URBAN AMERICA",
+   "date": "2022-09-25T03:04:38Z",
+   "duration": "00:38:23",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/58075818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-25%2F172d56a1-642b-8d2d-b8c9-73a50f09d6f8.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/THE-NEW-KKK-IN-URBAN-AMERICA-e1oar7a",
+   "desc": "The new kkk is BLACK AND LATINOS KILLIMG BLACKS AND LATINOS IN 2022- SAD BUT TRUE MARTIN LUTHER KING IS DOING BACKFLIPS IN HIS GRAVE AT WHATS HAPPENING TODAY IN URBAN AMERICA. JUST DYSFUNCTIONAL BEHVIOR"
+  },
+  {
+   "title": "STOP SHOOTING AND KILLING ONE ANOTHER!!!",
+   "date": "2022-09-18T02:57:36Z",
+   "duration": "01:08:54",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/57732862/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-18%2F286275574-44100-2-2e755fcd9c7f7.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/STOP-SHOOTING-AND-KILLING-ONE-ANOTHER-e1o0c9u",
+   "desc": "EP.197 TOPIC AND DISCUSSION: STOP HATING AND KILLING ONE ANOTHER MY BLACK AND LATINO PEOPLE!!! ENOUGH IS eNOUGH ITS WHACK!!!  SUPPORT OUR PODCAST BY PURCHASING OUR MERCH HOODSTARWORLD.COM  DONATIONS ARE WELCOMED TO…"
+  },
+  {
+   "title": "PNB ROCK SHOT AND KILLED IN SOUTH CENTRAL LA",
+   "date": "2022-09-13T21:13:10Z",
+   "duration": "00:48:10",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/57525716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-13%2F8044212a-855f-9bbe-125a-d5caa0678776.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/PNB-ROCK-SHOT-AND-KILLED-IN-SOUTH-CENTRAL-LA-e1nq20k",
+   "desc": "ROBBERY GONE BAD PHILLY RAPPER PNB ROCK WAS SHOT AND KILLED ROBBERY GONE WRONG. ONCE AGAIN SENSLESS GUN VIOLENCE HAS KILLED ANOTHER LEGEND IN HIPHOP. This episode is sponsored by Hoodstarworld.com follow us on ig…"
+  },
+  {
+   "title": "QUEEN ELIZABETH DEATH",
+   "date": "2022-09-09T22:03:12Z",
+   "duration": "00:59:10",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/57338101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-9%2F1348f41e-99be-bc28-959e-2c44f4b3f8a6.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/QUEEN-ELIZABETH-DEATH-e1nkapl",
+   "desc": "topic of discussion: QUEEN ELIZABETH DEATH.  OUR PODCAST IS SPONSORED BY HOODSTARWORLD.COM go shop today. donations are welcomed send to cashapp $hoodstar3265tvradio01 follow us on ig @respect_da_game_podcast_"
+  },
+  {
+   "title": "BLACK N BROWN IN AMERICA 2022",
+   "date": "2022-09-07T17:38:52Z",
+   "duration": "00:46:08",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/57226441/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-7%2F3317c294-8776-d66e-e107-38b26c8db7ba.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/BLACK-N-BROWN-IN-AMERICA-2022-e1ngto9",
+   "desc": "Through all the pain and suffering racism injustice mass incarceration. Look what our commun ities has become. SELF GENOCIDE SELF HATE!!! WE AS AN ENTIRE COMMUNITY GOTTA DO WAY BETTER. STOP KILLING ONE ANOTHER AND LETS…"
+  },
+  {
+   "title": "DO BETTER",
+   "date": "2022-09-02T18:11:36Z",
+   "duration": "00:30:49",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/57012753/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-2%2Fc710d252-905c-fc20-26cb-efbc63267216.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/DO-BETTER-e1nad2h",
+   "desc": "TOPIC OF DISCUSSION: MISSISSIPPI WATER CRISIS,ELECTION TIME AND THE AGENDA,THE YOUTH CHASING CLOUT FRO THEW STREETS, LOVING THOSE WHO LOVE YOU."
+  },
+  {
+   "title": "DO THE CRIME- DO THE TIME- STOP COMPLAINING",
+   "date": "2022-08-17T16:02:16Z",
+   "duration": "00:46:56",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/56295848/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-17%2F281276212-44100-2-00936967f8c3d.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/DO-THE-CRIME--DO-THE-TIME--STOP-COMPLAINING-e1mkgv8",
+   "desc": "AYO IF YOU COMMIT A CRIME AND GET CAUGHT THEN MAN UP AND DO YOUR TIME PERIOD. STOP COMPLAINING BOUT THE CONDITIONS YOU PLACED YOURSELF IN."
+  },
+  {
+   "title": "HIPHOP 30 YRS LATER EP.188",
+   "date": "2022-08-12T03:13:48Z",
+   "duration": "01:05:20",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/56072272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-12%2F280521883-44100-2-527df6c5f01c4.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HIPHOP-30-YRS-LATER-EP-188-e1mdmkg",
+   "desc": "THE JOURNEY CONTINUES NOW ITS TIME FOR HIPHOP TO PIVOT AND CHANE THE NEGATIVE NARRATIVE."
+  },
+  {
+   "title": "OWN IT! CLAIM IT! ITS YOURS!!!",
+   "date": "2022-08-01T15:43:54Z",
+   "duration": "00:37:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/55596662/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-1%2F278979226-44100-2-05c4a62392e71.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/OWN-IT--CLAIM-IT--ITS-YOURS-e1lv65m",
+   "desc": "TRUTH BE TOLD! DONT INCLUDE THE REST OF THE POPULATION FOR THE CAUSE AND SPREAD OF MONKEYPOX."
+  },
+  {
+   "title": "VETERANS EARN THEIR BENEFITS US GOVT.",
+   "date": "2022-07-30T16:43:07Z",
+   "duration": "00:37:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/55522790/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-6-30%2F278732807-44100-2-b379cbaf7a15f.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/VETERANS-EARN-THEIR-BENEFITS-US-GOVT-e1lsu16",
+   "desc": "LETS DO RIGHT BY OUR VETERANS NOW."
+  },
+  {
+   "title": "SOCIAL MEDIA IMPACT",
+   "date": "2022-07-21T17:06:15Z",
+   "duration": "00:46:16",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/55137474/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-6-21%2F277447852-44100-2-ed07337305b8a.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/SOCIAL-MEDIA-IMPACT-e1lh5o2",
+   "desc": "SOCIAL MEDIA  SMOKING MIRRORS"
+  },
+  {
+   "title": "MAJOR RECORD LABELS ENOUGH IS ENOUGH",
+   "date": "2022-06-12T19:32:31Z",
+   "duration": "01:14:08",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/53389968/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-5-12%2F271265065-44100-2-af4744361e197.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/MAJOR-RECORD-LABELS-ENOUGH-IS-ENOUGH-e1jrr6g",
+   "desc": "STOP EXPLOPITED OUR CULTURE AND PROGRAMMING OUR YOUTH TO BE DEMONIC...NO MORE ENOUGH IS ENOUGH"
+  },
+  {
+   "title": "The culture is to dope to be broke!",
+   "date": "2022-06-10T21:55:47Z",
+   "duration": "02:16:30",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/53322906/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-5-10%2F271000489-44100-2-3273076b37645.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/The-culture-is-to-dope-to-be-broke-e1jppmq",
+   "desc": "We breaking indie artist records on our podcast tune in and submit yours today.  shop with us www.HOODSTARWORLD.com follow ig @hoodstar365 tiktok @hoodstarworld youtube/hoodstarworld"
+  },
+  {
+   "title": "243 MASS SHOOTING IN AMERICA 2022",
+   "date": "2022-06-06T17:19:14Z",
+   "duration": "00:42:14",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/53103766/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-5-6%2F270111725-44100-2-86a856af843a8.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/243-MASS-SHOOTING-IN-AMERICA-2022-e1jj3mm",
+   "desc": "ayo this is beyond ignorance to human life... Something drastic has to be done"
+  },
+  {
+   "title": "AMERICA IS OUT OF ORDER",
+   "date": "2022-06-06T13:46:38Z",
+   "duration": "00:47:50",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/53092467/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-5-6%2F270074817-44100-2-0bcc4320011e8.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/AMERICA-IS-OUT-OF-ORDER-e1jiolj",
+   "desc": "2022 USA GUN VIOLENCE IS OUT OF CONTROL"
+  },
+  {
+   "title": "Protect our children AMERICA!!",
+   "date": "2022-05-25T22:30:52Z",
+   "duration": "00:48:40",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/52560346/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-4-25%2F3de9b721-8dcc-69af-1193-5b2e7a1ec41c.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Protect-our-children-AMERICA-e1j2h0q",
+   "desc": "WE THE DEMAND ASSAULT RIFLES ARE BANNED AMERICA NOW"
+  },
+  {
+   "title": "YESTERDAY VOTES IS NOT TODAYS VOTES",
+   "date": "2022-05-24T17:51:34Z",
+   "duration": "00:43:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/52503133/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-4-24%2Fd364235c-bbb0-9c84-cc53-108287a7d68d.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/YESTERDAY-VOTES-IS-NOT-TODAYS-VOTES-e1j0p4t",
+   "desc": "Enough is enough people its time to stand up!"
+  },
+  {
+   "title": "RICO WHO? ysl",
+   "date": "2022-05-24T16:23:29Z",
+   "duration": "00:31:54",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/52498902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-4-24%2F506d7e9a-1045-ecce-e1c1-88087d223bea.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/RICO-WHO--ysl-e1j0l0m",
+   "desc": "RICO IS FED RUNNIN DOWN ON YO ASS FO LIFE!!!"
+  },
+  {
+   "title": "WHO IS THE MOST POWERFUL COUNTRY IN THE WORLD TODAY 2022?",
+   "date": "2022-04-06T15:14:56Z",
+   "duration": "00:54:14",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/50176143/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-6%2F04cba6eb-3107-116f-ab00-a0f4b717000b.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WHO-IS-THE-MOST-POWERFUL-COUNTRY-IN-THE-WORLD-TODAY-2022-e1gpomf",
+   "desc": "WHATS ON YOUR MIND ON THE WORLD TODAY?"
+  },
+  {
+   "title": "WHAT IS LUV",
+   "date": "2022-03-15T02:44:40Z",
+   "duration": "01:18:22",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/49059681/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-15%2F253793811-44100-2-9650be1c20305.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WHAT-IS-LUV-e1fnmd1",
+   "desc": "What is luv to you?"
+  },
+  {
+   "title": "IS IT TIME TO LEGALIZE GUNS IN AMERICA",
+   "date": "2022-03-13T19:09:56Z",
+   "duration": "00:31:16",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/48992876/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-13%2F253520682-44100-2-f44c79a4e9152.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/IS-IT-TIME-TO-LEGALIZE-GUNS-IN-AMERICA-e1fll5c",
+   "desc": "ITS 2022 AND SENSELESS GUN VIOLENCE IS AT AN ALLTIME HIGH..MR BIDEN LET US PROTECT OURSELVES AND FAMILY. PODCAST IS SPONSORED BY HOODSTARWORLD.COM"
+  },
+  {
+   "title": "its supposed to be entertainment",
+   "date": "2022-03-04T21:02:19Z",
+   "duration": "01:00:04",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/46558893/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-0-23%2Fc7a696ea-dd3a-a665-6c65-a8a7ff610ae0.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/its-supposed-to-be-entertainment-e1dbc7d",
+   "desc": "Stop believing rappers just enjoy the music and live your life."
+  },
+  {
+   "title": "WHATS MAKES YOU QUALIFIED ep.157",
+   "date": "2022-03-04T20:46:16Z",
+   "duration": "00:34:29",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/48561940/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-4%2Fa136511c-96b5-8aad-f707-205866ccce01.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WHATS-MAKES-YOU-QUALIFIED-ep-157-e1f8gak",
+   "desc": "What have you done in your lifetime? To give up game on life? huh"
+  },
+  {
+   "title": "UKRAIN VS RUSSIA ep.156",
+   "date": "2022-03-04T17:53:17Z",
+   "duration": "00:25:16",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/48554504/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-4%2F251822150-44100-2-5fe7b3267c83a.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/UKRAIN-VS-RUSSIA-ep-156-e1f8928",
+   "desc": "THERE ARE MANY FACTORS TO WHY RUSSIA HAS TRANSGRESSED AGAINST UKRAIN. Take a listen in to ep. 156 then lets discuss how it can be all resolved."
+  },
+  {
+   "title": "NEVA AGAIN",
+   "date": "2022-02-05T01:59:12Z",
+   "duration": "00:50:20",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/47197387/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-1-5%2F2fce18f4-c595-93b0-4108-e0ddf4a453a2.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/NEVA-AGAIN-e1durob",
+   "desc": "NEVA AGAIN WILL I EXTEND MYSELF FOR PEOPLE WHO WOULD GICE A F..K IF I DIED TODAY.."
+  },
+  {
+   "title": "nah bruh",
+   "date": "2021-03-11T01:43:37Z",
+   "duration": "00:26:51",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10885095/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-2-6%2F55070466-44100-2-0f96ddc980ad5.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/nah-bruh-ebamh7",
+   "desc": "general topic"
+  },
+  {
+   "title": "respect da game yo",
+   "date": "2021-03-11T01:41:54Z",
+   "duration": "00:49:22",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/11277878/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-2-19%2F57588602-44100-2-71201ae44d56f.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/respect-da-game-yo-ebmm3m",
+   "desc": "general topics"
+  },
+  {
+   "title": "babymama drama 2020 EP 95",
+   "date": "2021-03-11T01:39:58Z",
+   "duration": "00:30:48",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/15572324/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-5-22%2F84491705-44100-2-4f1b2eb5d0e7.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/babymama-drama-2020-EP-95-efpnt4",
+   "desc": "REFLECTING ON MY CHILDREN AND MANY FATHERS OUT THERE... WHO HEARTS ARE EMPTY DUE TO BABYMAMA DRAMA WHICH HAS AFFECTED THE KIDS..."
+  },
+  {
+   "title": "Songs",
+   "date": "2021-03-11T01:38:24Z",
+   "duration": "00:29:58",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/27955444/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-03-11%2Fda4aa239260becfb9098c963b38dae9b.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Songs-erjkpk",
+   "desc": "we talk about the hamster cult and lana cult"
+  },
+  {
+   "title": "WELCOME HOME BOBBY SHMURDER",
+   "date": "2021-02-24T18:46:34Z",
+   "duration": "00:29:49",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/27333940/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-1-24%2F8ee0731c-527b-032d-86e6-776cd86abaef.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WELCOME-HOME-BOBBY-SHMURDER-er0lrk",
+   "desc": "TOPIC OF DISCUSSION TIGER WOODS, BOBBY SHMURDER"
+  },
+  {
+   "title": "",
+   "date": "2021-02-22T20:40:46Z",
+   "duration": "00:09:52",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/27115339/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-02-22%2Ff710c202824fc7794f9b8b4b1ca54dda.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/ep-eqq0cb",
+   "desc": "kids talk podcast ep 4 s1"
+  },
+  {
+   "title": "MEEKMILL VS 6IX9INE WHY?",
+   "date": "2021-02-17T01:37:18Z",
+   "duration": "00:46:28",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/26817646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-1-17%2Fb2b7bf0c-29c3-4f03-26da-500ad430c261.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/MEEKMILL-VS-6IX9INE-WHY-eqgtle",
+   "desc": "Is rap beef real or has it turned to WWE ?"
+  },
+  {
+   "title": "uzivert diamond?",
+   "date": "2021-02-06T20:14:07Z",
+   "duration": "00:27:24",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/26316639/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-02-06%2F3915ddcb58073e6e51f4f2673ad8f99f.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/uzivert-diamond-eq1kcv",
+   "desc": "kids talk this week topic uzivert diamond on his forehead?"
+  },
+  {
+   "title": "how yall doing with stating at home kids?",
+   "date": "2021-01-25T20:59:51Z",
+   "duration": "00:59:56",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/25713098/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-01-25%2Fc5121b130f7eca6a25d5304d4b0a7c44.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/how-yall-doing-with-stating-at-home-kids-epf70a",
+   "desc": "kids general topics....."
+  },
+  {
+   "title": "Welcome to our Podcast kids talk podcast ep.2",
+   "date": "2021-01-22T21:21:12Z",
+   "duration": "00:29:53",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/25584655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-01-23%2F47892e9c6fbdd957da91aa1628fef6d3.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Welcome-to-our-Podcast-kids-talk-podcast-ep-2-epb9if",
+   "desc": "kids talk general kids conversations...tell your kids to tune in.."
+  },
+  {
+   "title": "ALWAYS 100 WITH @JAILHITTA & @HOODSTAR365",
+   "date": "2021-01-13T19:39:04Z",
+   "duration": "00:38:12",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/25151876/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-0-13%2Fb75b2ff8-747d-1e34-6ae7-27b461aadb0c.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/ALWAYS-100-WITH-JAILHITTA--HOODSTAR365-eou2u4",
+   "desc": "Been a minute since we had a conversation. go listen in and take heed....."
+  },
+  {
+   "title": "Live interview with@baddiemillie from RUFF RYDERS RADIO",
+   "date": "2021-01-13T18:50:22Z",
+   "duration": "01:00:58",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/25149482/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-0-13%2F0b3e264e-18ab-853d-f8b0-584da3b0c982.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Live-interview-withbaddiemillie-from-RUFF-RYDERS-RADIO-eou0ja",
+   "desc": "in dept interview with radio personality @baddiemillie by way of Yonkers NYC dope conversation. listen in and avsorb these jewels. tune in daily to HOODSTAR365TVRADIO.com also Please go shop with us at…"
+  },
+  {
+   "title": "2020 year in reflection ep 110",
+   "date": "2020-12-23T04:06:34Z",
+   "duration": "00:29:10",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/24330048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-12-23%2F39950e9aa8fcc8383eb99451bbada391.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/2020-year-in-reflection-ep-110-eo50c0",
+   "desc": "a year review with hoodstar365 reflection of 2020"
+  },
+  {
+   "title": "kids talk podcast ep 1",
+   "date": "2020-12-22T20:33:28Z",
+   "duration": "00:15:39",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/24317238/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-12-22%2Faa0f3b14ad3fd92d65adbb2e8b593830.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/kids-talk-podcast-ep-1-eo4jrm",
+   "desc": "new podcast ibn and anaiyah talk about kids topics let your kids tune in. merch avail at hoodstar365tvradio.com"
+  },
+  {
+   "title": "Pop Smoke,KingVon, Mo3, all shot killed 2020",
+   "date": "2020-11-12T05:32:52Z",
+   "duration": "00:57:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/22473278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-10-12%2Fe8925f94-67b5-0e24-6b24-bc497051b9d3.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Pop-Smoke-KingVon--Mo3--all-shot-killed-2020-emcb3u",
+   "desc": "senseless violence killed many rappers who have influenced the culture... Now whats the solution or remedy?"
+  },
+  {
+   "title": "LETS GET THEIR KNEES OFF OUR NECKS",
+   "date": "2020-11-12T04:20:14Z",
+   "duration": "00:21:57",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/22471221/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-11-12%2Fb1abb40e1107202f1675c2cb847d5215.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/LETS-GET-THEIR-KNEES-OFF-OUR-NECKS-emc93l",
+   "desc": "Enough is enough its time for all black and latinos to come together by supporting each others businesses. Thus creating wealth within our communities"
+  },
+  {
+   "title": "GOYA YOU ARE OFFICIALLY CANCELLED EP 98",
+   "date": "2020-07-12T05:40:19Z",
+   "duration": "00:25:58",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/16448082/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-6-12%2F7544a811-6130-f5fe-17e4-43bd58fafd76.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/GOYA-YOU-ARE-OFFICIALLY-CANCELLED-EP-98-egkf4i",
+   "desc": "SO DONE WITH GOYA"
+  },
+  {
+   "title": "@NBA PLUS THE CORONA VIRUS = 0",
+   "date": "2020-07-12T05:20:18Z",
+   "duration": "00:42:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/16447668/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-6-12%2F70cc16c6-5a96-8aa4-c3c0-35d5d51c2194.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/NBA-PLUS-THE-CORONA-VIRUS--0-egkenk",
+   "desc": "The nba should just cancel the season before a player dies...."
+  },
+  {
+   "title": "POWER TO THE PEOPLE ep.94 RESPECT DA GAME PODCAST",
+   "date": "2020-06-14T17:21:10Z",
+   "duration": "00:28:37",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/15176662/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-5-14%2F82204763-44100-2-c518029a1cbec.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/POWER-TO-THE-PEOPLE-ep-94-RESPECT-DA-GAME-PODCAST-efdlgm",
+   "desc": "This week has taken a slight turn for improving how we are policed...The people have to stay up to fight racist. those days of oppressing in America is over!!!!!!!!! please follow us on youtube/hoodstar365tv    tiktok…"
+  },
+  {
+   "title": "new world order vs freedom fighters",
+   "date": "2020-06-09T22:32:36Z",
+   "duration": "00:39:56",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/14966021/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-5-9%2F80911709-44100-2-0a738592d031c.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/new-world-order-vs-freedom-fighters-ef77q5",
+   "desc": "its bigger then the GEIRGE FLOYD protest. its the battle for control of the money and its by laws...wake up"
+  },
+  {
+   "title": "THE HOOD TURNT UP",
+   "date": "2020-05-31T14:46:19Z",
+   "duration": "00:35:07",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/14549892/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-4-31%2F78306828-44100-2-5556231e00a5e.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/THE-HOOD-TURNT-UP-eeqhe4",
+   "desc": "ALL ACROSS AMERIKKKA ITS CITIZEN ARE PROTESTING GOVT AND POLICE OPPRESSION OF ITS CITIZENS...."
+  },
+  {
+   "title": "WE THE PEOPLE ARE SICK & TIRED OF BEING OPPRESSED",
+   "date": "2020-05-30T16:24:14Z",
+   "duration": "00:35:07",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/14513650/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-4-30%2F78079434-44100-2-d3dcd3b29d2fd.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WE-THE-PEOPLE-ARE-SICK--TIRED-OF-BEING-OPPRESSED-eepe1i",
+   "desc": "The time has come in America where the oppression and racism has met its head.. we the people demand change NOW"
+  },
+  {
+   "title": "ENOUGH IS ENOUGH",
+   "date": "2020-05-29T15:12:36Z",
+   "duration": "00:57:04",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/14466668/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-4-29%2F77775373-44100-2-72eb59faa8808.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/ENOUGH-IS-ENOUGH-eeo05c",
+   "desc": "George Floyd was killed by a white police officer in minn and it created a violent reaction from the its citizens...enough is enough with being abused and oppressed by the police..."
+  },
+  {
+   "title": "learn and invest in your visions",
+   "date": "2020-04-30T23:56:56Z",
+   "duration": "00:29:59",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/13137423/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-04-30%2F481e507ccd6f51eed6d89d1febe56923.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/learn-and-invest-in-your-visions-edfe2f",
+   "desc": "Do whats best for you sometime...life is but once...tune in to www.Hoodstar365tvradio.com and shop with us at www.HSworldwide.site ig tiktok @hoodstar365tvradio  youtube/hoodstar365tv go subscribe.."
+  },
+  {
+   "title": "live with @Hoodstar365tvradio",
+   "date": "2020-03-19T23:52:25Z",
+   "duration": "00:49:22",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/11277899/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-2-19%2F57588602-44100-2-71201ae44d56f.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/live-with-Hoodstar365tvradio-ebmm4b",
+   "desc": "general topics"
+  },
+  {
+   "title": "WHY was CORONA VIRUS CREATED AND RELEASED EP 78 respect da game podcast",
+   "date": "2020-03-06T23:18:51Z",
+   "duration": "00:26:51",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10885493/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-2-6%2F55070466-44100-2-0f96ddc980ad5.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WHY-was-CORONA-VIRUS-CREATED-AND-RELEASED-EP-78-respect-da-game-podcast-ebamtl",
+   "desc": "The question who created this virus ? lets find them and lock they ass up go tune in to our new radio station www.HOODSTAR365TVRADIO.com  follow @hoodstar365"
+  },
+  {
+   "title": "MEGAN STALLION knock it off!!!!!!! EP. 76",
+   "date": "2020-03-02T23:27:25Z",
+   "duration": "01:02:14",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10768125/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-2-2%2F53892016-44100-2-f5c0224063add.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/MEGAN-STALLION-knock-it-off--------EP--76-eb749t",
+   "desc": "How is it an artist is discovered by a indie label who then invest in him or her and gets their career in the light. Then the artist wants to walk away or redo the contract they agreed to and signed? Remember the grass…"
+  },
+  {
+   "title": "CORONAVIRUS HAS LANDED IN AMERICA/ EP 75 RESPECT DA GAME PODCAST HOSTED BY @HOODSTAR365",
+   "date": "2020-02-29T21:17:13Z",
+   "duration": "00:42:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10717865/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-29%2F53509253-44100-2-fa986219a3738.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/CORONAVIRUS-HAS-LANDED-IN-AMERICA-EP-75-RESPECT-DA-GAME-PODCAST-HOSTED-BY-HOODSTAR365-eb5j79",
+   "desc": "ITS GETTING REAL OUT HERE NOW TSUNAMI STRIKES JAPAN, BLIZZARD HIT STATE OF NY,EARTHQUkes ets now this coronavirus there isnt a cure or a sysytem to stop it from spreading across the country.. go subscribe to our…"
+  },
+  {
+   "title": "DEPRESSION SADNESS LONINESS IS REAL EP 73",
+   "date": "2020-02-25T18:54:27Z",
+   "duration": "01:22:14",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10620201/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-25%2F52362118-44100-2-4295350a959cf.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/DEPRESSION-SADNESS-LONINESS-IS-REAL-EP-73-eb2jr9",
+   "desc": "With everything goin on today...at a fast pace the attention span is minutes now...so we got to remain faithful and patience and believe in the most high....take a listen take what ever good you get from our podcasts…"
+  },
+  {
+   "title": "its time for our millionaires to step up",
+   "date": "2020-02-21T05:45:27Z",
+   "duration": "00:59:22",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10522062/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-21%2F51569219-44100-2-52b46b4d915c6.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/its-time-for-our-millionaires-to-step-up-eavk0e",
+   "desc": "the time has come for our leaders from our hoods to sit at the table to come up with a solution to combat the sickness running through our people minds.. its time to deprogram & reprogram...and get our community in…"
+  },
+  {
+   "title": "never ever quit EP 68",
+   "date": "2020-02-19T02:18:55Z",
+   "duration": "00:37:08",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10469404/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-19%2F50867351-44100-2-df396cd20f50a.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/never-ever-quit-EP-68-eau0is",
+   "desc": "neer quit keep striving towards all your dreams. life is but once.... support our movement www.HOODSTARTHEBRAND.COM. go follow us on ig @hoodstar365tvradio GO SUBSCRIBE TO YOUTUBE HOODSTAR365TV And watch all our content"
+  },
+  {
+   "title": "manifest everything you ever wanted Ep.67",
+   "date": "2020-02-18T01:40:20Z",
+   "duration": "01:32:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10445847/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-18%2F50481199-44100-2-317f2b4cab974.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/manifest-everything-you-ever-wanted-Ep-67-eat9in",
+   "desc": "Ive worked so hard for a year and a half non stop 7 days a week creating a good source of energy. To manifest all my dreams and desires in this life. Iam wealthy now seeking for the universe to grant it to me in…"
+  },
+  {
+   "title": "REST EASY KOBE GIGI EP61",
+   "date": "2020-02-12T17:10:47Z",
+   "duration": "00:36:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10325137/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-12%2F48110659-44100-2-ca6de54c099fc.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/REST-EASY-KOBE-GIGI-EP61-eapjmh",
+   "desc": "THANK GOD EVERYDAY"
+  },
+  {
+   "title": "in the news trump kobe trolls ep 57",
+   "date": "2020-02-12T02:35:30Z",
+   "duration": "00:36:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10325183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-12%2F48110659-44100-2-ca6de54c099fc.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/in-the-news-trump-kobe-trolls-ep-57-eapjnv",
+   "desc": "general topics concerning trump news kobe death etc"
+  },
+  {
+   "title": "NOT GUILTY IS THE VERDICT ep 56",
+   "date": "2020-02-06T23:39:05Z",
+   "duration": "00:43:35",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10217737/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-6%2F47066313-44100-2-7397ed5b8d748.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/NOT-GUILTY-IS-THE-VERDICT-ep-56-eamaq9",
+   "desc": "Trump mission continues on...defeating the democrats in every phase  and we touch on the NBA trades etc and lilttle entertainment news"
+  },
+  {
+   "title": "WHO RUN THIS HOUSE? TRUMP DO!!!",
+   "date": "2020-02-02T04:05:20Z",
+   "duration": "01:08:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/10116051/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-1-2%2F46327752-44100-2-fe2ea965b955d.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/WHO-RUN-THIS-HOUSE--TRUMP-DO-eaj7gj",
+   "desc": "GENERAL TOPIC FROMPOLITICS TO SPORTS AND LIFE IN GENERAL."
+  },
+  {
+   "title": "RIP KOBE BRYANT & GIGI with @HOODSTAR365",
+   "date": "2020-01-27T22:01:59Z",
+   "duration": "00:36:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/9992385/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-0-27%2F45454329-44100-2-1bf4842ea15aa.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/RIP-KOBE-BRYANT--GIGI-with-HOODSTAR365-eafeo1",
+   "desc": "GENERAL TOPIC CONCERNING THE DEATH OF KOBE BRYANT AND HIS BABYGIRL . so sad!!!!!"
+  },
+  {
+   "title": "knock it off part 2",
+   "date": "2020-01-17T14:43:04Z",
+   "duration": "00:20:05",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/9697804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-0-14%2F43434844-44100-2-38825c5517bb1.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/knock-it-off-part-2-ea6f2c",
+   "desc": "general topics concerning our daily lives with your host HOODSTAR365"
+  },
+  {
+   "title": "knock it off",
+   "date": "2020-01-15T01:54:10Z",
+   "duration": "00:20:05",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/9697829/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-0-14%2F43434844-44100-2-38825c5517bb1.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/knock-it-off-ea6f35",
+   "desc": "The time has come we must step up and take back our communities... its beyond out of control"
+  },
+  {
+   "title": "trump not playing no games",
+   "date": "2020-01-07T14:27:16Z",
+   "duration": "00:11:14",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/9539768/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-0-6%2F42278690-44100-1-c84c4c8a87c14.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/trump-not-playing-no-games-ea1kno",
+   "desc": "iran iraq or any other country in the world.. if it doesnt benefit the usa then it doesnt matter...the world wants to come here. we def dont want to go live there..."
+  },
+  {
+   "title": "RESPECT DA GAME PODCAST hosted by Ali HOODSTAR365 (Trailer)",
+   "date": "2019-12-22T17:25:11Z",
+   "duration": "00:00:36",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/9209592/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-05%2F0005b8db4790de8116c4d6b82faedbf7.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/ep-e9ni9o",
+   "desc": ""
+  },
+  {
+   "title": "whats your thoughts with our president impeached",
+   "date": "2019-12-19T22:09:58Z",
+   "duration": "00:27:30",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/9150085/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-03-05%2F995eb6c21bdfbaa02c972d4d74819a18.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/whats-your-thoughts-with-our-president-impeached-e9lo65",
+   "desc": "news or fake new"
+  },
+  {
+   "title": "HAPPI TURKEE DEY WIT CHITOWN INDIE ARTIST DJTONEBONE",
+   "date": "2019-11-29T02:20:15Z",
+   "duration": "00:30:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/8710648/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-28%2F8860ae112046000bc1d10e44b59bb1d3.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HAPPI-TURKEE-DEY-WIT-CHITOWN-INDIE-ARTIST-DJTONEBONE-e98b1o",
+   "desc": "HOME WORKING HOODSTARENT LLC AND ITS OVER BRAND ...... WHILE YALL CELEBRATING SAVAGES.... HOODSTAR365 MIXTAPE SERIES WORLDWIDE ON SOUNDCLOUD"
+  },
+  {
+   "title": "YOU got yoUR LLC EP.37",
+   "date": "2019-11-18T03:00:51Z",
+   "duration": "00:30:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/8507106/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-28%2Fc56fb04fff3d82f8445d2c571c9a14dd.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/YOU-got-yoUR-LLC-EP-37-e92492",
+   "desc": "BOUT TIME NOW LETS DO BUSINESS ... HOODSTAR365TV@GMAIL.COM E.A. TORRES"
+  },
+  {
+   "title": "Protect the water machines FLINT",
+   "date": "2019-11-12T17:49:57Z",
+   "duration": "00:29:59",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/8411013/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-28%2Fc3490f47e20b874fd686fa5acd69d040.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/Protect-the-water-machines-FLINT-e8v6e5",
+   "desc": "LETS GO FLINT TO ALL MY KILLAS AND 100 DOLLA BALLAS BIG HOMIES GET ON THAT EARLY PROTECT THOSE MACHINES,THEY TURN AIR INTO WATER AND PUMPS OUT 3K OF FREE WATER IN FLINT PUERTO RICO BAHAMAS TEXAS AND SOON MANY MORE…"
+  },
+  {
+   "title": "@TANCAT777 PULLED UP ON @HOODSTAR365TV",
+   "date": "2019-11-09T05:51:22Z",
+   "duration": "00:28:51",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/8347996/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-28%2F8988882288a53b12136595852231a396.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/TANCAT777-PULLED-UP-ON-HOODSTAR365TV-e8t8ss",
+   "desc": "DOPE VIVE WYTH GOOD SISTA FROM ALABAMA WW.HOODSTAR365TV.COM"
+  },
+  {
+   "title": "The disable need love too",
+   "date": "2019-11-04T02:20:07Z",
+   "duration": "00:40:11",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/8144763/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-10-3%2F32577533-44100-2-f247d71300b15.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/The-disable-need-love-too-e8n2dr",
+   "desc": "@jailhitta one night stand with a beautiful handicapped woman..she was .looking like kim k so he couldnt help himself...."
+  },
+  {
+   "title": "IF THE SHOE FITS!!!",
+   "date": "2019-11-02T17:38:44Z",
+   "duration": "00:04:19",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/8023053/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F69278c02ae3e6c6c96a6a7fbc1746cb0.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/IF-THE-SHOE-FITS-e8jbid",
+   "desc": "WHEN BABYMOMMA HAS TO PAY BABYDAD CHILD SUPPORT..... THOUGHTS? LETS TALK LEAVE A COMMENT OR EMAIL RESPECTDAGAMEPODCAST@GMAIL.COM MERCH AVAIL  WWW.HOODSTARTHEBRAND.COM SUBSCRIBE TO YOUTUBE/HOODSTAR365TV"
+  },
+  {
+   "title": "nj female mc @lyriq333 stops by hoodstar365 studios",
+   "date": "2019-10-28T16:15:06Z",
+   "duration": "00:30:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/7702267/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-27%2F4b76bdf2affd3a4a4c95115ff0846a75.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/nj-female-mc-lyriq333-stops-by-hoodstar365-studios-e89i9r",
+   "desc": "dope session with lyiq dope convo great energy.... go follow her run her numbers up"
+  },
+  {
+   "title": "RESPECT DA GAME PODCAST EP 23",
+   "date": "2019-10-26T04:00:32Z",
+   "duration": "01:00:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/7612982/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-26%2F9bb63810caf8e6a7043bdd07d96fa548.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/RESPECT-DA-GAME-PODCAST-EP-23-e86r3m",
+   "desc": "LETS TALK"
+  },
+  {
+   "title": "bmore rapper stops by taymoney410",
+   "date": "2019-10-25T02:46:50Z",
+   "duration": "00:29:19",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/7558409/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-26%2F14a49ba57e43dae2c43e315af9c00b07.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/bmore-rapper-stops-by-taymoney410-e855q9",
+   "desc": "taymoney410 stopped by and we chopped it up...go subscribe to our youtube/hoodstar365tv also merch avail at www/Hoodstarthebrand.com"
+  },
+  {
+   "title": "lets talk ep.20",
+   "date": "2019-10-22T18:16:14Z",
+   "duration": "00:59:56",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/7361982/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F47eb0ab2a3efba34cb6eab13f987aa3c.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/lets-talk-ep-20-e7v5vu",
+   "desc": "all topics"
+  },
+  {
+   "title": "DONT TEST MY GANSTER",
+   "date": "2019-10-19T22:16:33Z",
+   "duration": "00:23:30",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/7268923/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-9-19%2F29931404-44100-2-e0e23f3ad9a17.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/DONT-TEST-MY-GANSTER-e7sb3r",
+   "desc": "HEAVY DISCUSSION... EVERYDAY PLIGHT IN URBAN AMERICA... DONT TEST MY GANGSTER"
+  },
+  {
+   "title": "hiphop/world news ep 17",
+   "date": "2019-10-17T15:18:21Z",
+   "duration": "00:30:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/7184830/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F4835589a0084b04f8a24a51e32350bfb.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/hiphopworld-news-ep-17-e7povu",
+   "desc": "topics concerning china,lebron james comments,also hiphop news"
+  },
+  {
+   "title": "IM INSPIRED TO INSPIRE THE WORLD",
+   "date": "2019-10-16T00:59:30Z",
+   "duration": "00:29:04",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/7154664/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-25%2F1030bc3f0c517753aa5098536b427864.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/IM-INSPIRED-TO-INSPIRE-THE-WORLD-e7orh8",
+   "desc": "I QUIT THE RAT RACE WORKING AND SKAVING FOR SOMEONE ELSE DREAMS....IM AN ENTREPRENAUR SEEKING SUCCESS OWN MY OWN TERMS... DONATIONS ARE WELCOMED VIA PAYPAL/HOODSTARTHEBRAND@GMAIL.COM"
+  },
+  {
+   "title": "whats is gangster",
+   "date": "2019-10-08T17:48:46Z",
+   "duration": "00:29:27",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/5751149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-24%2Fb8728a67059ba9a07f00b73bb4ffe4f5.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/whats-is-gangster-e6e0td",
+   "desc": "what is it"
+  },
+  {
+   "title": "FAKE NEWS OR FACTS?",
+   "date": "2019-10-03T16:39:44Z",
+   "duration": "00:30:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/5141848/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2F7153a04fce3991402bad199a17aa6197.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/FAKE-NEWS-OR-FACTS-e5rdso",
+   "desc": "STAY TRUE TO YOURSELVES...BELIEVE IN YOUR BLESSINGS..KEEP MOVING TOWARDS YOUR GOALS..DEFLECT NEGATIVE ENERGY NEGATIVE TO POSITIVE....GUNS DOWN GET MONEY"
+  },
+  {
+   "title": "lets come together",
+   "date": "2019-09-30T15:16:55Z",
+   "duration": "00:30:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4974644/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fd2a4063557732cac267323b84026db20.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/lets-come-together-e5majk",
+   "desc": "its time for the madness to end....in our state of minds...this singular thought process has destroyed our communties... with misinformation...open your eyes and ears close your mouths and listen learn...lets build…"
+  },
+  {
+   "title": "test my gangster",
+   "date": "2019-09-30T13:56:21Z",
+   "duration": "00:27:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4973811/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-20%2Fa401d9c51bca1a6d5f0306d1edf14be0.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/test-my-gangster-e5m9pj",
+   "desc": "monday morning news"
+  },
+  {
+   "title": "LIFE & ITS STRUGGLES",
+   "date": "2019-09-24T17:18:25Z",
+   "duration": "00:20:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4825205/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-8-24%2F24812720-44100-2-af84b5862bc54.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/LIFE--ITS-STRUGGLES-e5holl",
+   "desc": "NO MATTER WHAT LIFE HAS TO OFFER WE MUST REMAIN PATIENCE & FAITHFUL YES GOD IS GREAT AND HE ALWAYS COMES THROUGH  STAY POSITIVE KEEP GOING MERCH: www.HOODSTARTHEBRAND.COM"
+  },
+  {
+   "title": "RATS",
+   "date": "2019-09-20T17:03:20Z",
+   "duration": "00:29:59",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4747938/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-19%2F3346e6707554bc89abf226700e8b729c.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/RATS-e5fd72",
+   "desc": "DISCUSSION 69 JIM JONES BLOODS GANGS AND THE REALITY OF THE CONSEQUENCES HOSTED By @HOODSTAR365TV   www.Hoodstarthebrand,com"
+  },
+  {
+   "title": "fake gangsters",
+   "date": "2019-09-19T15:11:02Z",
+   "duration": "00:58:00",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4730855/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-8-19%2F24202220-44100-2-7a44c5a40c069.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/fake-gangsters-e5esh7",
+   "desc": "when you decide to come off the porch to the streets.... then you have to be a man and deal with the consequences...."
+  },
+  {
+   "title": "flexibility",
+   "date": "2019-09-18T04:00:55Z",
+   "duration": "00:40:37",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4707112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-8-18%2F24048506-44100-2-384d52349166a.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/flexibility-e5e5b8",
+   "desc": "stay focused and whatever comes your way just adjust and keep it moving"
+  },
+  {
+   "title": "truth be told",
+   "date": "2019-09-17T22:55:05Z",
+   "duration": "00:52:16",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4703253/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-8-17%2F24014296-44100-2-d31f2e6032fce.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/truth-be-told-e5e1il",
+   "desc": "let the truth be told"
+  },
+  {
+   "title": "HOW I STARTED MY BRAND",
+   "date": "2019-09-13T19:19:39Z",
+   "duration": "00:17:01",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4644615/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-02-19%2F3ee385835e3e26a4693451f98caa392a.m4a",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/HOW-I-STARTED-MY-BRAND-e5c8a7",
+   "desc": "DISCUSSION HOW I STARTED HOODSTAR THE BRAND  GO TO WWW.HOODSTARTHEBRAND.COM"
+  },
+  {
+   "title": "REAL ONES DONT LEAN",
+   "date": "2019-09-10T15:02:46Z",
+   "duration": "00:49:50",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4594388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-8-10%2F22968692-44100-2-907232153961f.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/REAL-ONES-DONT-LEAN-e5an8k",
+   "desc": "SPECIAL GUEST ON THE SHOW BALTIMORE SUPER PRODUCER general conversations about many topics HOODSTARTHEBRAND.COM"
+  },
+  {
+   "title": "NEGATIVE TO POSITIVE",
+   "date": "2019-09-10T03:06:53Z",
+   "duration": "00:50:32",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4588088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-8-10%2F22917523-44100-2-2482e9a2de89f.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/NEGATIVE-TO-POSITIVE-e5ah3o",
+   "desc": "GENERAL DISCUSSION CONCERNING OUR COMMUNTIES MERCH HOODSTARTHEBRAND.COM"
+  },
+  {
+   "title": "SELF REFLECTION",
+   "date": "2019-09-01T19:18:13Z",
+   "duration": "00:42:02",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4454936/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-8-1%2F22250281-44100-2-661ff5df0a0ff.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/SELF-REFLECTION-e56f2o",
+   "desc": "general conversations whats goin on in the world today  merch avail www.Hoodstarthebrand.com"
+  },
+  {
+   "title": "SELF MOTIVATE",
+   "date": "2019-09-01T01:10:43Z",
+   "duration": "00:54:58",
+   "audio": "https://anchor.fm/s/de0b624/podcast/play/4445471/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2019-7-31%2F22200466-44100-2-07d6be6dff362.mp3",
+   "link": "https://podcasters.spotify.com/pod/show/respectdagamepodcast/episodes/SELF-MOTIVATE-e565qv",
+   "desc": "discussion life survival in and out of prison. max b snow billy etc MERCH AVAIL HOODSTARTHEBRAND.COM"
+  }
  ]
 }

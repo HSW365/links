@@ -1,0 +1,34 @@
+name: Respect Da Game new episodes
+
+# Every 6 hours: read the podcast RSS and put any new episode on /podcast/ (list, player and schema).
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/podcast_feed.py", "podcast/index.html"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: podcast-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/podcast_feed.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "HSW365 podcast bot"; git config user.email "hsw365media@gmail.com"
+          git add podcast
+          git diff --cached --quiet && { echo "No new episodes"; exit 0; }
+          git commit -qm "Podcast: refresh episodes [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done

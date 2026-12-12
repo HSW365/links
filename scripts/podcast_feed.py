@@ -25,7 +25,7 @@ RSS = "https://anchor.fm/s/de0b624/podcast/rss"
 APPLE = "https://podcasts.apple.com/us/podcast/respect-da-game-podcast-hosted-by-ali-hoodstar365/id1480161956"
 SPOTIFY = "https://open.spotify.com/show/3ACx1fa4Feutj1tWFZc06h"
 PAGE_URL = "https://hsw365.github.io/links/podcast/"
-SHOW_LIST = 24
+SHOW_LIST = 12
 IT = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 
 
@@ -55,7 +55,7 @@ def fetch(old):
             date = ""
         ep = {"title": (it.findtext("title") or "").strip(), "date": date,
               "duration": (it.findtext(IT + "duration") or "").strip(), "audio": audio,
-              "link": (it.findtext("link") or "").strip(), "desc": clean_text(it.findtext("description"))}
+              "link": (it.findtext("link") or "").strip(), "desc": clean_text(it.findtext("description"), 170)}
         if keep.get(audio, {}).get("spotify"):
             ep["spotify"] = keep[audio]["spotify"]
         eps.append(ep)
@@ -64,7 +64,15 @@ def fetch(old):
     cover = img.get("href") if img is not None else ""
     if cover:
         try:
-            open(os.path.join(DIR, "cover.jpg"), "wb").write(get(cover))
+            raw = get(cover)
+            try:  # keep the hero image light: 860px JPEG
+                import io
+                from PIL import Image
+                im = Image.open(io.BytesIO(raw)).convert("RGB")
+                im.thumbnail((860, 860))
+                im.save(os.path.join(DIR, "cover.jpg"), "JPEG", quality=84, optimize=True, progressive=True)
+            except Exception:
+                open(os.path.join(DIR, "cover.jpg"), "wb").write(raw)
         except Exception as e:
             print("cover skipped:", e)
     return {"show": (ch.findtext("title") or "").strip(), "cover": cover,

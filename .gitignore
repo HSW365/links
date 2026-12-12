@@ -10,3 +10,4 @@
 service-account*.json
 secrets/
 *.sqlite
+__pycache__/

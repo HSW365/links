@@ -72,24 +72,25 @@ def fetch(old):
             "total": len(eps), "episodes": eps}
 
 
-def dur_iso(d):
+def secs(d):
     p = [int(x) for x in re.findall(r"\d+", d or "")]
-    if not p:
-        return ""
-    if len(p) == 1:
-        p = [0, 0] + p
-    while len(p) < 3:
-        p = [0] + p
-    h, m, s = p[-3:]
-    return f"PT{h}H{m}M{s}S"
+    t = 0
+    for x in p[-3:]:
+        t = t * 60 + x
+    return t
+
+
+def dur_iso(d):
+    t = secs(d)
+    return f"PT{t // 3600}H{t % 3600 // 60}M{t % 60}S" if t else ""
 
 
 def dur_label(d):
-    iso = dur_iso(d)
-    if not iso:
+    t = secs(d)
+    if not t:
         return ""
-    h, m, _ = [int(x) for x in re.findall(r"\d+", iso)]
-    return f"{h} hr {m} min" if h else f"{m} min"
+    h, m = t // 3600, t % 3600 // 60
+    return f"{h} hr {m} min" if h else f"{max(m, 1)} min"
 
 
 def day(d):

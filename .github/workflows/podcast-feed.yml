@@ -1,9 +1,9 @@
 name: Respect Da Game new episodes
 
-# Every 6 hours: read the podcast RSS and put any new episode on /podcast/ (list, player and schema).
+# Every hour: merge his self-hosted releases with the Spotify for Creators back catalog into his own feed (podcast/feed.xml) and /podcast/.
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

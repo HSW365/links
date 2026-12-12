@@ -1,0 +1,40 @@
+name: Podcast page preview
+
+# Branch preview only: refresh the episode list from the real RSS and take desktop + phone screenshots
+# of /podcast/ so the page can be reviewed before it goes live. Never runs on main.
+on:
+  push:
+    branches: [selfhost]
+    paths: ["podcast/index.html", "scripts/podcast_feed.py", ".github/workflows/podcast-preview.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  shot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pillow && python scripts/podcast_feed.py
+      - name: Screenshots
+        run: |
+          mkdir -p preview
+          python -m http.server 8000 >/dev/null 2>&1 &
+          sleep 2
+          google-chrome --headless=new --no-sandbox --hide-scrollbars --virtual-time-budget=8000 \
+            --window-size=1440,3400 --screenshot=preview/podcast-desktop.png http://localhost:8000/podcast/
+          google-chrome --headless=new --no-sandbox --hide-scrollbars --virtual-time-budget=8000 \
+            --window-size=390,3000 --force-device-scale-factor=2 --screenshot=preview/podcast-phone.png http://localhost:8000/podcast/
+          google-chrome --headless=new --no-sandbox --hide-scrollbars --virtual-time-budget=6000 \
+            --window-size=390,1100 --force-device-scale-factor=2 --screenshot=preview/links-phone.png http://localhost:8000/
+      - name: Commit
+        run: |
+          git config user.name "HSW365 podcast bot"; git config user.email "hsw365media@gmail.com"
+          git add preview podcast
+          git diff --cached --quiet && exit 0
+          git commit -qm "Podcast preview screenshots + episode refresh [skip ci]"
+          git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}"
